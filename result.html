@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CBT Result</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="result-container">
+        <h1>Your Exam Result</h1>
+        <p id="score">Loading...</p> <!-- Default message before the score is loaded -->
+        <button onclick="window.location.href='index.html'">Go to Login</button>
+    </div>
+
+    <script>
+        // Check if the score parameter exists in the URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const score = urlParams.get('score');
+
+        // Display score if it exists, else show a default message
+        if (score !== null) {
+            document.getElementById('score').textContent = `You scored ${score} out of 30.`;
+        } else {
+            document.getElementById('score').textContent = 'Score not available.';
+        }
+    </script>
+
+    <script src="js/scripts.js"></script> 
+</body>
+</html>
