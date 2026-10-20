@@ -3,286 +3,315 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CBT Exam</title>
+    <title>Teachers' IQ and Aptitude Test</title>
     <link rel="stylesheet" href="css/styles.css">
-</head>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CBT Exam</title>
-    <link rel="stylesheet" href="styles.css"> <!-- Your CSS -->
 </head>
 <body>
     <div class="exam-container">
-        <h1>Welcome to the CBT Exam <br> <b>INSTRUCTION !!! : Do NOT refresh the page after submission</b>  </h1>
-        <p id="userGreeting"></p> <!-- Displaying the username here -->
+        <h1>
+            Teachers' IQ and Aptitude Test<br>
+            <b>INSTRUCTIONS: Answer all questions. Do NOT refresh the page after submission.</b>
+        </h1>
 
-        <!-- Exam Content -->
+        <p id="userGreeting"></p>
+
+        <!-- Examination Timer -->
         <div class="timer">
             Time Left: <span id="time">20:00</span>
         </div>
 
-        <!-- Exam Form -->
+        <!-- Examination Form -->
         <form id="examForm">
+
             <!-- Question 1 -->
             <div class="question">
-                <p>1. Under which conditions is work done  </p>
-                <input type="radio" name="q1" value="A"> A) A man supports a heavy load on his head with hands. <br>
-                <input type="radio" name="q1" value="B"> B) A woman holds a pot of water <br>
-                <input type="radio" name="q1" value="C"> C) A boy climbs onto a table  <br>
-                <input type="radio" name="q1" value="D"> D) A man pushes against a stationary petrol tanker 
+                <p>1. What number comes next in the sequence: 2, 4, 8, 16, ___?</p>
+                <input type="radio" name="q1" value="A"> A) 24<br>
+                <input type="radio" name="q1" value="B"> B) 30<br>
+                <input type="radio" name="q1" value="C"> C) 32<br>
+                <input type="radio" name="q1" value="D"> D) 34
             </div>
+
             <!-- Question 2 -->
             <div class="question">
-                <p>2. Rainbow is formed when sunlight undergoes </p>
-                <input type="radio" name="q2" value="A"> A) reflection <br>
-                <input type="radio" name="q2" value="B"> B) refraction <br>
-                <input type="radio" name="q2" value="C"> C) dispersion <br>
-                <input type="radio" name="q2" value="D"> D) diffraction
+                <p>2. Which word does not belong with the others?</p>
+                <input type="radio" name="q2" value="A"> A) Novel<br>
+                <input type="radio" name="q2" value="B"> B) Textbook<br>
+                <input type="radio" name="q2" value="C"> C) Dictionary<br>
+                <input type="radio" name="q2" value="D"> D) Bicycle
             </div>
+
             <!-- Question 3 -->
             <div class="question">
-                <p>3. Find the value of a capacitor with voltage 5V and 30C. </p>
-                <input type="radio" name="q3" value="A"> A) 7f<br>
-                <input type="radio" name="q3" value="B"> B) 6f<br>
-                <input type="radio" name="q3" value="C"> C) 15f<br>
-                <input type="radio" name="q3" value="D"> D) 0.17f 
+                <p>3. If all tutors are teachers and some teachers are writers, which statement must be true?</p>
+                <input type="radio" name="q3" value="A"> A) All teachers are tutors<br>
+                <input type="radio" name="q3" value="B"> B) All tutors are teachers<br>
+                <input type="radio" name="q3" value="C"> C) All writers are tutors<br>
+                <input type="radio" name="q3" value="D"> D) No tutor is a writer
             </div>
+
+            <!-- Question 4 -->
             <div class="question">
-                <p>4. When a bus is accelerating, it must be </p>
-                <input type="radio" name="q4" value="A"> A) changing its speed <br>
-                <input type="radio" name="q4" value="B"> B) changing its velocity <br>
-                <input type="radio" name="q4" value="C"> C) changing its position <br>
-                <input type="radio" name="q4" value="D"> D) changing its direction
+                <p>4. A teacher has 36 exercise books and shares them equally among 6 pupils. How many books does each pupil receive?</p>
+                <input type="radio" name="q4" value="A"> A) 5<br>
+                <input type="radio" name="q4" value="B"> B) 6<br>
+                <input type="radio" name="q4" value="C"> C) 7<br>
+                <input type="radio" name="q4" value="D"> D) 8
             </div>
+
             <!-- Question 5 -->
             <div class="question">
-                <p>5.The friction due to air mass can be reduced by  </p>
-                <input type="radio" name="q5" value="A"> A) streaming <br>
-                <input type="radio" name="q5" value="B"> B) lubricating<br>
-                <input type="radio" name="q5" value="C"> C) propeller <br>
-                <input type="radio" name="q5" value="D"> D) precipitation
+                <p>5. Book is to reading as fork is to ___.</p>
+                <input type="radio" name="q5" value="A"> A) Drawing<br>
+                <input type="radio" name="q5" value="B"> B) Eating<br>
+                <input type="radio" name="q5" value="C"> C) Writing<br>
+                <input type="radio" name="q5" value="D"> D) Sleeping
             </div>
+
             <!-- Question 6 -->
             <div class="question">
-                <p>6.Which of the following operates based on magnetic effect of electric current?</p>
-                <input type="radio" name="q6" value="A"> A) electric heater <br>
-                <input type="radio" name="q6" value="B"> B) photocell <br>
-                <input type="radio" name="q6" value="C"> C) Dynamo <br>
-                <input type="radio" name="q6" value="D"> D) Cold cathode
+                <p>6. What number is missing: 3, 6, 9, ___, 15?</p>
+                <input type="radio" name="q6" value="A"> A) 10<br>
+                <input type="radio" name="q6" value="B"> B) 11<br>
+                <input type="radio" name="q6" value="C"> C) 12<br>
+                <input type="radio" name="q6" value="D"> D) 13
             </div>
+
             <!-- Question 7 -->
             <div class="question">
-                <p>7. When a charged ebonite rod is brought near a charged glass rod, there will be </p>
-                <input type="radio" name="q7" value="A"> A) attraction <br>
-                <input type="radio" name="q7" value="B"> B) repulsion <br>
-                <input type="radio" name="q7" value="C"> C) spark <br>
-                <input type="radio" name="q7" value="D"> D) no force experienced
+                <p>7. If yesterday was Monday, what day will it be the day after tomorrow?</p>
+                <input type="radio" name="q7" value="A"> A) Wednesday<br>
+                <input type="radio" name="q7" value="B"> B) Thursday<br>
+                <input type="radio" name="q7" value="C"> C) Friday<br>
+                <input type="radio" name="q7" value="D"> D) Sunday
             </div>
+
             <!-- Question 8 -->
             <div class="question">
-                <p>8. Pilots uses aneroid barometer to know the height above sea level because </p>
-                <input type="radio" name="q8" value="A"> A) Very accurate <br>
-                <input type="radio" name="q8" value="B"> B) Small and convenient  <br>
-                <input type="radio" name="q8" value="C"> C) Heavy and huge <br>
-                <input type="radio" name="q8" value="D"> D) Costly 
+                <p>8. Which is the smallest number?</p>
+                <input type="radio" name="q8" value="A"> A) 0.8<br>
+                <input type="radio" name="q8" value="B"> B) 0.08<br>
+                <input type="radio" name="q8" value="C"> C) 0.18<br>
+                <input type="radio" name="q8" value="D"> D) 0.81
             </div>
+
             <!-- Question 9 -->
             <div class="question">
-                <p>9.light ray passing from air into water at an angle of 30º from the normal in air would  </p>
-                <input type="radio" name="q9" value="A"> A) make an angle greater than 300 in water surface<br>
-                <input type="radio" name="q9" value="B"> B) be completely absorbed by the water surface <br>
-                <input type="radio" name="q9" value="C"> C) be completely reflected by the water surface <br>
-                <input type="radio" name="q9" value="D"> D) make an angle less than 300 from the normal in water
+                <p>9. Choose the word closest in meaning to "accurate."</p>
+                <input type="radio" name="q9" value="A"> A) Careless<br>
+                <input type="radio" name="q9" value="B"> B) Correct<br>
+                <input type="radio" name="q9" value="C"> C) Unclear<br>
+                <input type="radio" name="q9" value="D"> D) Delayed
             </div>
+
             <!-- Question 10 -->
             <div class="question">
-                <p>10. A solid cube of aluminum is 1.5cm on each edge. The density of aluminum is 2700kgm−1. Find the mass of the cube. </p>
-                <input type="radio" name="q10" value="A"> A) 7.5g <br>
-                <input type="radio" name="q10" value="B"> B) 9.1g <br>
-                <input type="radio" name="q10" value="C"> C) 12.0g<br>
-                <input type="radio" name="q10" value="D"> D) 7.8g
+                <p>10. A class has 18 boys and 12 girls. What fraction of the class are girls?</p>
+                <input type="radio" name="q10" value="A"> A) 1/3<br>
+                <input type="radio" name="q10" value="B"> B) 2/3<br>
+                <input type="radio" name="q10" value="C"> C) 3/5<br>
+                <input type="radio" name="q10" value="D"> D) 1/2
             </div>
+
             <!-- Question 11 -->
             <div class="question">
-                <p>11.Electrolysis can be investigated using   </p>
-                <input type="radio" name="q11" value="A"> A) Galvanometer  <br>
-                <input type="radio" name="q11" value="B"> B) Ammeter <br>
-                <input type="radio" name="q11" value="C"> C) Galvanometer <br>
-                <input type="radio" name="q11" value="D"> D) Voltmeter
+                <p>11. Find the next letter: A, C, E, G, ___.</p>
+                <input type="radio" name="q11" value="A"> A) H<br>
+                <input type="radio" name="q11" value="B"> B) I<br>
+                <input type="radio" name="q11" value="C"> C) J<br>
+                <input type="radio" name="q11" value="D"> D) K
             </div>
+
             <!-- Question 12 -->
             <div class="question">
-                <p>12. The degree of precision of a vernier caliper is</p>
-                <input type="radio" name="q12" value="A"> A) 0.005cm <br>
-                <input type="radio" name="q12" value="B"> B) 0.01cm <br>
-                <input type="radio" name="q12" value="C"> C) 0.1cm <br>
-                <input type="radio" name="q12" value="D"> D) 1.0cm
+                <p>12. If 5 pens cost ₦750, how much will 8 pens cost at the same rate?</p>
+                <input type="radio" name="q12" value="A"> A) ₦900<br>
+                <input type="radio" name="q12" value="B"> B) ₦1,000<br>
+                <input type="radio" name="q12" value="C"> C) ₦1,200<br>
+                <input type="radio" name="q12" value="D"> D) ₦1,500
             </div>
+
             <!-- Question 13 -->
             <div class="question">
-                <p>13.In a solar panel, solar beam is concentrated by using </p>
-                <input type="radio" name="q13" value="A"> A) Concave mirror <br>
-                <input type="radio" name="q13" value="B"> B) Convex mirror <br>
-                <input type="radio" name="q13" value="C"> C) Plane mirror  <br>
-                <input type="radio" name="q13" value="D"> D) Triangular mirror
+                <p>13. Which shape has the greatest number of sides?</p>
+                <input type="radio" name="q13" value="A"> A) Triangle<br>
+                <input type="radio" name="q13" value="B"> B) Pentagon<br>
+                <input type="radio" name="q13" value="C"> C) Hexagon<br>
+                <input type="radio" name="q13" value="D"> D) Rectangle
             </div>
+
             <!-- Question 14 -->
             <div class="question">
-                <p>14.A rectifier is a device that changes </p>
-                <input type="radio" name="q14" value="A"> A) D.C to D.C <br>
-                <input type="radio" name="q14" value="B"> B) D.C to A.C <br>
-                <input type="radio" name="q14" value="C"> C) A.C to A.C <br>
-                <input type="radio" name="q14" value="D"> D) A.C to D.C
+                <p>14. All school principals are staff members. Mr. Ade is a school principal. Therefore, Mr. Ade is a staff member. Is this conclusion valid?</p>
+                <input type="radio" name="q14" value="A"> A) Yes<br>
+                <input type="radio" name="q14" value="B"> B) No<br>
+                <input type="radio" name="q14" value="C"> C) Cannot be determined<br>
+                <input type="radio" name="q14" value="D"> D) Only sometimes
             </div>
+
             <!-- Question 15 -->
             <div class="question">
-                <p>15.The dimension of young's modulus,E is given by </p>
-                <input type="radio" name="q15" value="A"> A) MLT−1 <br>
-                <input type="radio" name="q15" value="B"> B) MT−2 <br>
-                <input type="radio" name="q15" value="C"> C) ML−1T−2 <br>
-                <input type="radio" name="q15" value="D"> D) M−1T
+                <p>15. A lesson begins at 9:35 a.m. and lasts 45 minutes. When does it end?</p>
+                <input type="radio" name="q15" value="A"> A) 10:10 a.m.<br>
+                <input type="radio" name="q15" value="B"> B) 10:15 a.m.<br>
+                <input type="radio" name="q15" value="C"> C) 10:20 a.m.<br>
+                <input type="radio" name="q15" value="D"> D) 10:25 a.m.
             </div>
+
             <!-- Question 16 -->
             <div class="question">
-                <p>16.A sonometer's fundamental note is 50Hz, what is the new frequency when the tension is four times the original?</p>
-                <input type="radio" name="q16" value="A"> A) 25Hz <br>
-                <input type="radio" name="q16" value="B"> B) 200Hz <br>
-                <input type="radio" name="q16" value="C"> C) 100Hz <br>
-                <input type="radio" name="q16" value="D"> D) 250Hz
+                <p>16. Which pair has the same relationship as "teacher : school"?</p>
+                <input type="radio" name="q16" value="A"> A) Doctor : hospital<br>
+                <input type="radio" name="q16" value="B"> B) Farmer : book<br>
+                <input type="radio" name="q16" value="C"> C) Student : chalk<br>
+                <input type="radio" name="q16" value="D"> D) Driver : lesson
             </div>
+
             <!-- Question 17 -->
             <div class="question">
-                <p>17.A thick glass tumbler cracks when boiling water is poured into it because </p>
-                <input type="radio" name="q17" value="A"> A) The inside expands less rapidly than the outside <br>
-                <input type="radio" name="q17" value="B"> B) The inside expands more rapidly than the outside <br>
-                <input type="radio" name="q17" value="C"> C) The expansion is even <br>
-                <input type="radio" name="q17" value="D"> D) It does not expand
+                <p>17. What number comes next: 1, 4, 9, 16, 25, ___?</p>
+                <input type="radio" name="q17" value="A"> A) 30<br>
+                <input type="radio" name="q17" value="B"> B) 32<br>
+                <input type="radio" name="q17" value="C"> C) 36<br>
+                <input type="radio" name="q17" value="D"> D) 49
             </div>
+
             <!-- Question 18 -->
             <div class="question">
-                <p>18.If a sheet of an insulating material is inserted between the plates of an air capacitor, the capacitance will</p>
-                <input type="radio" name="q18" value="A"> A) increase <br>
-                <input type="radio" name="q18" value="B"> B) become zero <br>
-                <input type="radio" name="q18" value="C"> C) decrease <br>
-                <input type="radio" name="q18" value="D"> D) remain unchanged
+                <p>18. If no late assignments are accepted and Ada submits her work late, what follows?</p>
+                <input type="radio" name="q18" value="A"> A) Her work must be accepted<br>
+                <input type="radio" name="q18" value="B"> B) Her work will not be accepted<br>
+                <input type="radio" name="q18" value="C"> C) She will receive full marks<br>
+                <input type="radio" name="q18" value="D"> D) The rule does not apply to her
             </div>
+
             <!-- Question 19 -->
             <div class="question">
-                <p>19. A mass of gas at 40mmHg is heated from 298k to 348k at constant volume. Cal the pressure exerted by the gas.</p>
-                <input type="radio" name="q19" value="A"> A) 50.21mmHg <br>
-                <input type="radio" name="q19" value="B"> B) 46.71mmHg <br>
-                <input type="radio" name="q19" value="C"> C) 42.35mmHg <br>
-                <input type="radio" name="q19" value="D"> D) 35.12mmHg
+                <p>19. Rearrange the letters "L I S T E N" to form a word meaning "quiet."</p>
+                <input type="radio" name="q19" value="A"> A) Silent<br>
+                <input type="radio" name="q19" value="B"> B) Tinsel<br>
+                <input type="radio" name="q19" value="C"> C) Enlist<br>
+                <input type="radio" name="q19" value="D"> D) Inlets
             </div>
+
             <!-- Question 20 -->
             <div class="question">
-                <p>20. The distance between two successive crests of a water wave is 0.25m. If a particle on the surface of the water makes four 
-                    <br> complete vertical oscillations in one second. Calculate the speed of the wave.</p>
-                <input type="radio" name="q20" value="A"> A) 4ms−1<br>
-                <input type="radio" name="q20" value="B"> B) 3ms−1  <br>
-                <input type="radio" name="q20" value="C"> C) 2ms−1 <br>
-                <input type="radio" name="q20" value="D"> D) 1ms−1
+                <p>20. A teacher marks 24 scripts in 2 hours at a constant rate. How many scripts can the teacher mark in 5 hours?</p>
+                <input type="radio" name="q20" value="A"> A) 48<br>
+                <input type="radio" name="q20" value="B"> B) 50<br>
+                <input type="radio" name="q20" value="C"> C) 60<br>
+                <input type="radio" name="q20" value="D"> D) 72
             </div>
+
             <!-- Question 21 -->
             <div class="question">
-                <p>21.The thermometer whose thermometric property is change in volume with temperature is</p>
-                <input type="radio" name="q21" value="A"> A) Resistance thermometer  <br>
-                <input type="radio" name="q21" value="B"> B) Thermocouple   <br>
-                <input type="radio" name="q21" value="C"> C) Bimetallic thermometer <br>
-                <input type="radio" name="q21" value="D"> D) Liquid-in-glass thermometer
+                <p>21. Which number does not fit the pattern: 5, 10, 15, 22, 25?</p>
+                <input type="radio" name="q21" value="A"> A) 5<br>
+                <input type="radio" name="q21" value="B"> B) 15<br>
+                <input type="radio" name="q21" value="C"> C) 22<br>
+                <input type="radio" name="q21" value="D"> D) 25
             </div>
+
             <!-- Question 22 -->
             <div class="question">
-                <p>22. If a body in linear motion changes from point P to Q, the motion is   </p>
-                <input type="radio" name="q22" value="A"> A) Translational <br>
-                <input type="radio" name="q22" value="B"> B) Rotational   <br>
-                <input type="radio" name="q22" value="C"> C) Simple harmonic <br>
-                <input type="radio" name="q22" value="D"> D) Circular
+                <p>22. If 3 notebooks and 2 pens cost ₦1,100, and each notebook costs ₦300, how much do the 2 pens cost altogether?</p>
+                <input type="radio" name="q22" value="A"> A) ₦100<br>
+                <input type="radio" name="q22" value="B"> B) ₦200<br>
+                <input type="radio" name="q22" value="C"> C) ₦300<br>
+                <input type="radio" name="q22" value="D"> D) ₦400
             </div>
+
             <!-- Question 23 -->
             <div class="question">
-                <p>23.Which of these gas laws is equivalent to workdone</p>
-                <input type="radio" name="q23" value="A"> A) Charle's law <br>
-                <input type="radio" name="q23" value="B"> B) Pressure law   <br>
-                <input type="radio" name="q23" value="C"> C) Boyle's law  <br>
-                <input type="radio" name="q23" value="D"> D) Gay Lussac's law
+                <p>23. Complete the analogy: Seed is to plant as egg is to ___.</p>
+                <input type="radio" name="q23" value="A"> A) Nest<br>
+                <input type="radio" name="q23" value="B"> B) Bird<br>
+                <input type="radio" name="q23" value="C"> C) Feather<br>
+                <input type="radio" name="q23" value="D"> D) Shell
             </div>
+
             <!-- Question 24 -->
             <div class="question">
-                <p>24.The process of adding impurities to a semiconductor material to increase its conductivity is </p>
-                <input type="radio" name="q24" value="A"> A) Rectification <br>
-                <input type="radio" name="q24" value="B"> B) Emission  <br>
-                <input type="radio" name="q24" value="C"> C) Doping  <br>
-                <input type="radio" name="q24" value="D"> D) Stabilization
+                <p>24. A school has 4 classes with 28 pupils in each class. How many pupils are there altogether?</p>
+                <input type="radio" name="q24" value="A"> A) 102<br>
+                <input type="radio" name="q24" value="B"> B) 108<br>
+                <input type="radio" name="q24" value="C"> C) 112<br>
+                <input type="radio" name="q24" value="D"> D) 124
             </div>
-             <!-- Question 25 -->
+
+            <!-- Question 25 -->
             <div class="question">
-                <p>25.The average translational kinetic energy of gas molecules depends on </p>
-                <input type="radio" name="q25" value="A"> A) Temperature only <br>
-                <input type="radio" name="q25" value="B"> B) Number of moles and temperature   <br>
-                <input type="radio" name="q25" value="C"> C) Pressure and temperature  <br>
-                <input type="radio" name="q25" value="D"> D) Pressure only
+                <p>25. Which word is the opposite of "expand"?</p>
+                <input type="radio" name="q25" value="A"> A) Increase<br>
+                <input type="radio" name="q25" value="B"> B) Enlarge<br>
+                <input type="radio" name="q25" value="C"> C) Contract<br>
+                <input type="radio" name="q25" value="D"> D) Extend
             </div>
+
             <!-- Question 26 -->
             <div class="question">
-                <p>26.Which of the following is the best as shaving mirror?</p>
-                <input type="radio" name="q26" value="A"> A) Concave mirror <br>
-                <input type="radio" name="q26" value="B"> B) Convex mirror    <br>
-                <input type="radio" name="q26" value="C"> C) plane mirror  <br>
-                <input type="radio" name="q26" value="D"> D) parabolic mirror
+                <p>26. If 12 workers complete a task in 6 days at the same rate, how many worker-days does the task require?</p>
+                <input type="radio" name="q26" value="A"> A) 18<br>
+                <input type="radio" name="q26" value="B"> B) 36<br>
+                <input type="radio" name="q26" value="C"> C) 72<br>
+                <input type="radio" name="q26" value="D"> D) 84
             </div>
-             <!-- Question 27 -->
+
+            <!-- Question 27 -->
             <div class="question">
-                <p>27. A refrigerator uses 150W. If it is kept on for 336 hours non-stop, what is the energy consumed in KWh? </p>
-                <input type="radio" name="q27" value="A"> A) 60.20KWh <br>
-                <input type="radio" name="q27" value="B"> B) 50.40KWh   <br>
-                <input type="radio" name="q27" value="C"> C) 25.01KWh <br>
-                <input type="radio" name="q27" value="D"> D) 30.20KWh
+                <p>27. Which item is different from the others?</p>
+                <input type="radio" name="q27" value="A"> A) Monday<br>
+                <input type="radio" name="q27" value="B"> B) Wednesday<br>
+                <input type="radio" name="q27" value="C"> C) January<br>
+                <input type="radio" name="q27" value="D"> D) Friday
             </div>
+
             <!-- Question 28 -->
             <div class="question">
-                <p>28.A gas that turns lime water milky is likely to be from </p>
-                <input type="radio" name="q28" value="A"> A) Trioxocarbonate(IV) <br>
-                <input type="radio" name="q28" value="B"> B) Chloride    <br>
-                <input type="radio" name="q28" value="C"> C) Trioxonitrate(V) <br>
-                <input type="radio" name="q28" value="D"> D) Tetraoxosulphate(VI)
+                <p>28. A number is doubled and then 7 is added. The result is 25. What is the number?</p>
+                <input type="radio" name="q28" value="A"> A) 7<br>
+                <input type="radio" name="q28" value="B"> B) 8<br>
+                <input type="radio" name="q28" value="C"> C) 9<br>
+                <input type="radio" name="q28" value="D"> D) 11
             </div>
+
             <!-- Question 29 -->
             <div class="question">
-                <p>29.In electrolysis, when same quantity of electricity is passed through different electrolytes, mass of substances deposited is proportional to </p>
-                <input type="radio" name="q29" value="A"> A) Molecular weight <br>
-                <input type="radio" name="q29" value="B"> B) Chemical equivalent   <br>
-                <input type="radio" name="q29" value="C"> C) Atomic number <br>
-                <input type="radio" name="q29" value="D"> D) Chemical equivalent per valency
+                <p>29. If the letters in the word TEACH are arranged alphabetically, which letter comes third?</p>
+                <input type="radio" name="q29" value="A"> A) A<br>
+                <input type="radio" name="q29" value="B"> B) C<br>
+                <input type="radio" name="q29" value="C"> C) E<br>
+                <input type="radio" name="q29" value="D"> D) H
             </div>
+
             <!-- Question 30 -->
             <div class="question">
-                <p>30.If the rate of evaporation is y, and the rate of condensation is x, then, a vapour is saturated when  </p>
-                <input type="radio" name="q30" value="A"> A) x > y <br>
-                <input type="radio" name="q30" value="B"> B) x   <br>
-                <input type="radio" name="q30" value="C"> C) x = y <br>
-                <input type="radio" name="q30" value="D"> D) x ≤ y
+                <p>30. Four teachers—A, B, C and D—stand in a line. A is before B, C is after B, and D is before A. Which teacher must be first?</p>
+                <input type="radio" name="q30" value="A"> A) A<br>
+                <input type="radio" name="q30" value="B"> B) B<br>
+                <input type="radio" name="q30" value="C"> C) C<br>
+                <input type="radio" name="q30" value="D"> D) D
             </div>
-            <!-- Submit button -->
+
+            <!-- Submit Button -->
             <button type="submit">Submit</button>
+
         </form>
     </div>
+
+    <!-- Display Username -->
     <script>
-        // Retrieve the username from the URL
         const urlParams = new URLSearchParams(window.location.search);
         const username = urlParams.get('username');
 
-        // Display the username in the exam page
         if (username) {
-            document.getElementById('userGreeting').textContent = `Hello, ${username}! Good luck on your exam.`;
+            document.getElementById('userGreeting').textContent =
+                `Hello, ${username}! Good luck on your test.`;
         }
     </script>
 
+    <!-- External JavaScript -->
+    <script src="js/scripts.js"></script>
 
-    <script src="js/scripts.js"></script> 
 </body>
 </html>
-
